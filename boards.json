@@ -1,0 +1,36 @@
+{
+  "menu": {
+    "cpu": "Processor"
+  },
+  "clearcore": {
+    "name": "Teknic ClearCore",
+    "vid.0": "0x2890",
+    "pid.0": "0x0022",
+    "vid.1": "0x2890",
+    "pid.1": "0x8022",
+    "upload.tool": "bossac",
+    "upload.protocol": "sam-ba",
+    "upload.maximum_size": "507904",
+    "upload.use_1200bps_touch": "true",
+    "upload.wait_for_upload_port": "true",
+    "upload.native_usb": "true",
+    "upload.offset": "0x4000",
+    "tools.bossac.upload.params.verbose": "-i -d -a",
+    "bootloader.tool": "openocd",
+    "bootloader.unlock_bits": "0x3F",
+    "bootloader.lock_bits": "0x2F",
+    "build.mcu": "cortex-m4",
+    "build.float": "hard",
+    "build.fpu": "fpv4-sp-d16",
+    "build.f_cpu": "120000000L",
+    "build.vid": "0x2890",
+    "build.pid": "0x0022",
+    "build.usb_product": "\"Teknic ClearCore\"",
+    "build.usb_manufacturer": "\"Teknic, Inc.\"",
+    "build.board": "ARM_ClearCore",
+    "build.core": "arduino",
+    "build.variant": "clearcore",
+    "build.extra_flags": "{build.usb_flags} -lc -DDEBUG",
+    "build.ldscript": "linker_scripts/gcc/flash_with_bootloader.ld"
+  }
+}
