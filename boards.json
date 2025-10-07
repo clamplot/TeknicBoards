@@ -4,6 +4,7 @@
   },
   "clearcore": {
     "name": "Teknic ClearCore",
+    "fqbn": "ClearCore:sam:clearcore",
     "vid.0": "0x2890",
     "pid.0": "0x0022",
     "vid.1": "0x2890",
